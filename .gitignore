@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Secrets: the account lives only in .env (copy .env.example)
+.env
+.env.*
+!.env.example
+
+# Run state: the session file holds a live access token for up to 15 min
+.local/
+
+# Gatling build output and reports
+target/
